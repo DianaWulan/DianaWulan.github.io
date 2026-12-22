@@ -4,8 +4,8 @@
 window.PORTFOLIO_DATA = {
   profile: {
     name: "Diana Wulandari",
-    email: "diana.wulandari@example.com",
-    linkedin: "https://www.linkedin.com/in/your-linkedin-username",
+    email: "diana.dianawulandari@gmail.com",
+    linkedin: "https://www.linkedin.com/in/dianawulandari",
     github: "https://github.com/DianaWulan"
   },
   content: {
