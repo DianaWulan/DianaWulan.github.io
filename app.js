@@ -182,12 +182,12 @@
     linkedin.target = "_blank";
     linkedin.rel = "noopener noreferrer";
 
-    const github = createEl("a", "btn btn-secondary", t.contact.githubLabel);
+    const github = createEl("a", "btn btn-primary", t.contact.githubLabel);
     github.href = data.profile.github;
     github.target = "_blank";
     github.rel = "noopener noreferrer";
 
-    const copyBtn = createEl("button", "btn btn-secondary", t.contact.copyEmailLabel);
+    const copyBtn = createEl("button", "btn btn-primary", t.contact.copyEmailLabel);
     copyBtn.type = "button";
     let copyTimer = null;
     copyBtn.addEventListener("click", async () => {
@@ -209,7 +209,7 @@
     [linkedin, github].forEach((btn) => {
       btn.addEventListener("click", () => {
         btn.classList.add("is-clicked");
-        setTimeout(() => btn.classList.remove("is-clicked"), 450);
+        setTimeout(() => btn.classList.remove("is-clicked"), 900);
       });
     });
 

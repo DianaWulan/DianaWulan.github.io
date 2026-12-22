@@ -308,10 +308,11 @@ a:hover {
 }
 
 .btn-primary:active,
-.btn-primary.is-clicked {
-  background-color: var(--accent-soft);
-  color: var(--accent-soft-text);
-  border-color: var(--accent);
+.btn-primary.is-clicked,
+.btn-primary.btn-copied {
+  background-color: #ffffff;
+  color: #0f766e;
+  border-color: #0f766e;
 }
 
 .btn-secondary {
