@@ -1,0 +1,243 @@
+// Edit this file to add new projects, skills, experiences, or update contact links.
+// Both English ("en") and Indonesian ("id") copy live here for easy maintenance.
+
+window.PORTFOLIO_DATA = {
+  profile: {
+    name: "Diana Wulandari",
+    email: "diana.wulandari@example.com",
+    linkedin: "https://www.linkedin.com/in/your-linkedin-username",
+    github: "https://github.com/DianaWulan"
+  },
+  content: {
+    en: {
+      nav: {
+        about: "About",
+        skills: "Skills",
+        projects: "Projects",
+        experience: "Experience",
+        contact: "Contact"
+      },
+      hero: {
+        badge: "QA Automation & SDET",
+        title: "Building reliable mobile & web quality through thoughtful automation.",
+        subtitle:
+          "Hi, I'm Diana Wulandari. I design resilient test frameworks, mobile automation suites, and quality gates that help engineering teams ship with confidence.",
+        ctaPrimary: "View Projects",
+        ctaSecondary: "Get in Touch",
+        stats: [
+          { label: "Focus", value: "Mobile & API Test Automation" },
+          { label: "Primary Stack", value: "Appium, Katalon, Groovy, Python" },
+          { label: "Domain", value: "Digital Banking & Core Systems" },
+          { label: "Availability", value: "Open to connect on LinkedIn" }
+        ]
+      },
+      about: {
+        heading: "About Me",
+        paragraphs: [
+          "I am a Software Development Engineer in Test (SDET) & QA Automation Engineer focused on mobile banking applications, multi-platform UI verification, and end-to-end regression reliability.",
+          "My work centers on turning repetitive manual checks into maintainable, self-healing automation suites, complete with structured test data matrices, deterministic assertions, and clear defect reporting."
+        ]
+      },
+      skills: {
+        heading: "Skills & Tech Stack",
+        lead: "Tools and practices I use to keep releases fast, traceable, and defect-free.",
+        groups: [
+          {
+            title: "Mobile & Web Automation",
+            items: ["Appium", "Katalon Studio", "Playwright", "Compose Multiplatform QA", "React Native Testing"]
+          },
+          {
+            title: "Languages & Scripting",
+            items: ["Groovy", "Java", "Python", "JavaScript", "SQL"]
+          },
+          {
+            title: "API, Host & CI/CD",
+            items: ["REST API Testing", "ISO 8583 Simulation", "Git & GitHub", "GitHub Actions", "Jira & Test Management"]
+          }
+        ]
+      },
+      projects: {
+        heading: "Featured Projects",
+        lead: "Selected automation frameworks and quality engineering initiatives. Easy to expand anytime.",
+        allFilter: "All",
+        items: [
+          {
+            title: "Mobile Banking E2E Automation Suite",
+            category: "Mobile QA",
+            year: "2026",
+            description:
+              "Modular Appium and Katalon test architecture covering onboarding, fund transfers, QR payments, and account inquiry with dynamic test data.",
+            tags: ["Katalon", "Appium", "Groovy", "Data-Driven"],
+            links: [
+              { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          },
+          {
+            title: "Resilient Locator & Self-Healing Strategy",
+            category: "Automation",
+            year: "2026",
+            description:
+              "Cross-platform testID standardization and fallback locator heuristics to reduce flaky mobile UI tests across Android and iOS builds.",
+            tags: ["testID", "Appium", "AST Healing", "CI Stability"],
+            links: [
+              { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          },
+          {
+            title: "QA Traceability & Execution Dashboard",
+            category: "Web / Tools",
+            year: "2025",
+            description:
+              "Structured Requirements Traceability Matrix (RTM) and automated pass-rate reporting workflow connecting test cases to release readiness.",
+            tags: ["Google Sheets", "Python", "Reporting", "QA Ops"],
+            links: [
+              { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          }
+        ]
+      },
+      experience: {
+        heading: "Experience & Certifications",
+        items: [
+          {
+            role: "QA Automation Engineer / SDET",
+            org: "Digital Banking Technology",
+            period: "Present",
+            points: [
+              "Designed and maintained automated regression suites for mobile banking apps across React Native and Kotlin/Compose Multiplatform.",
+              "Standardized two-pillar verification patterns and dynamic screenshot evidence capture for audit-ready QA sign-offs.",
+              "Collaborated closely with developers and product teams to triage root causes and prevent regression leaks."
+            ]
+          }
+        ]
+      },
+      contact: {
+        heading: "Let's Connect",
+        lead: "Feel free to reach out on LinkedIn, explore my repositories on GitHub, or send an email.",
+        linkedinLabel: "LinkedIn Profile",
+        githubLabel: "GitHub Profile",
+        copyEmailLabel: "Copy Email",
+        copiedMessage: "Email address copied to clipboard."
+      },
+      footer: {
+        text: "Diana Wulandari. Built for easy updates and GitHub Pages.",
+        backToTop: "Back to top"
+      }
+    },
+    id: {
+      nav: {
+        about: "Tentang",
+        skills: "Keahlian",
+        projects: "Proyek",
+        experience: "Pengalaman",
+        contact: "Kontak"
+      },
+      hero: {
+        badge: "QA Automation & SDET",
+        title: "Menjaga kualitas aplikasi mobile & web lewat otomasi yang andal.",
+        subtitle:
+          "Halo, saya Diana Wulandari. Saya merancang framework pengujian, otomasi aplikasi mobile, dan quality gate agar tim engineering bisa merilis produk dengan percaya diri.",
+        ctaPrimary: "Lihat Proyek",
+        ctaSecondary: "Hubungi Saya",
+        stats: [
+          { label: "Fokus", value: "Otomasi Pengujian Mobile & API" },
+          { label: "Stack Utama", value: "Appium, Katalon, Groovy, Python" },
+          { label: "Domain", value: "Digital Banking & Core Systems" },
+          { label: "Status", value: "Terbuka terhubung di LinkedIn" }
+        ]
+      },
+      about: {
+        heading: "Tentang Saya",
+        paragraphs: [
+          "Saya adalah Software Development Engineer in Test (SDET) & QA Automation Engineer yang berfokus pada aplikasi mobile banking, verifikasi UI lintas platform, dan keandalan regresi end-to-end.",
+          "Pekerjaan saya berfokus mengubah pengujian manual yang berulang menjadi suite otomasi yang mudah dirawat, lengkap dengan matriks data uji terstruktur, asersi deterministik, dan pelaporan temuan yang jelas."
+        ]
+      },
+      skills: {
+        heading: "Keahlian & Tech Stack",
+        lead: "Tools dan praktik yang saya gunakan agar rilis tetap cepat, terukur, dan minim cacat.",
+        groups: [
+          {
+            title: "Otomasi Mobile & Web",
+            items: ["Appium", "Katalon Studio", "Playwright", "Compose Multiplatform QA", "React Native Testing"]
+          },
+          {
+            title: "Bahasa & Scripting",
+            items: ["Groovy", "Java", "Python", "JavaScript", "SQL"]
+          },
+          {
+            title: "API, Host & CI/CD",
+            items: ["REST API Testing", "Simulasi ISO 8583", "Git & GitHub", "GitHub Actions", "Jira & Manajemen Uji"]
+          }
+        ]
+      },
+      projects: {
+        heading: "Proyek Pilihan",
+        lead: "Beberapa inisiatif framework otomasi dan quality engineering. Mudah ditambah kapan saja.",
+        allFilter: "Semua",
+        items: [
+          {
+            title: "Suite Otomasi E2E Mobile Banking",
+            category: "Mobile QA",
+            year: "2026",
+            description:
+              "Arsitektur pengujian modular berbasis Appium dan Katalon yang mencakup onboarding, transfer dana, pembayaran QR, dan cek saldo dengan data dinamis.",
+            tags: ["Katalon", "Appium", "Groovy", "Data-Driven"],
+            links: [
+              { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          },
+          {
+            title: "Strategi Locator Tangguh & Self-Healing",
+            category: "Automation",
+            year: "2026",
+            description:
+              "Standardisasi testID lintas platform dan heuristik locator cadangan untuk menekan tes flaky di build Android maupun iOS.",
+            tags: ["testID", "Appium", "AST Healing", "CI Stability"],
+            links: [
+              { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          },
+          {
+            title: "Dashboard Traceability & Eksekusi QA",
+            category: "Web / Tools",
+            year: "2025",
+            description:
+              "Requirements Traceability Matrix (RTM) terstruktur dan alur pelaporan pass-rate otomatis yang menghubungkan test case ke kesiapan rilis.",
+            tags: ["Google Sheets", "Python", "Reporting", "QA Ops"],
+            links: [
+              { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          }
+        ]
+      },
+      experience: {
+        heading: "Pengalaman & Sertifikasi",
+        items: [
+          {
+            role: "QA Automation Engineer / SDET",
+            org: "Digital Banking Technology",
+            period: "Sekarang",
+            points: [
+              "Merancang dan memelihara suite regresi otomatis untuk aplikasi mobile banking di React Native dan Kotlin/Compose Multiplatform.",
+              "Menstandardisasi pola verifikasi dua pilar dan pengambilan bukti screenshot dinamis untuk kebutuhan audit QA.",
+              "Berkolaborasi erat dengan tim developer dan produk untuk menelusuri akar masalah dan mencegah kebocoran regresi."
+            ]
+          }
+        ]
+      },
+      contact: {
+        heading: "Mari Terhubung",
+        lead: "Silakan terhubung lewat LinkedIn, lihat repositori saya di GitHub, atau kirim email.",
+        linkedinLabel: "Profil LinkedIn",
+        githubLabel: "Profil GitHub",
+        copyEmailLabel: "Salin Email",
+        copiedMessage: "Alamat email berhasil disalin."
+      },
+      footer: {
+        text: "Diana Wulandari. Dibuat agar mudah diperbarui dan siap untuk GitHub Pages.",
+        backToTop: "Kembali ke atas"
+      }
+    }
+  }
+};

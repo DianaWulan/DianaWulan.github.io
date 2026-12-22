@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diana Wulandari | QA Automation &amp; SDET Portfolio</title>
+  <meta name="description" content="Portfolio of Diana Wulandari, QA Automation &amp; SDET specializing in mobile banking test automation, Appium, Katalon, and quality engineering." />
+  <meta name="author" content="Diana Wulandari" />
+
+  <!-- Open Graph / LinkedIn Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Diana Wulandari | QA Automation &amp; SDET Portfolio" />
+  <meta property="og:description" content="Explore selected QA automation projects, mobile testing frameworks, and engineering experience by Diana Wulandari." />
+  <meta property="og:url" content="https://dianawulan.github.io/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="id_ID" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Diana Wulandari | QA Automation &amp; SDET Portfolio" />
+  <meta name="twitter:description" content="QA Automation &amp; SDET Portfolio: Mobile Testing, Test Frameworks, and Quality Engineering." />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Diana Wulandari Home">
+        <span class="brand-mark" aria-hidden="true">DW</span>
+        <span class="brand-name">Diana Wulandari</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          id="lang-toggle"
+          class="control-btn"
+          aria-label="Switch language"
+          title="Switch language (EN / ID)"
+        >
+          EN / ID
+        </button>
+        <button
+          type="button"
+          id="theme-toggle"
+          class="control-btn"
+          aria-label="Toggle color theme"
+          title="Toggle Light / Dark mode"
+        >
+          <span class="theme-label">Dark</span>
+        </button>
+        <button
+          type="button"
+          id="menu-toggle"
+          class="control-btn menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="nav-mobile" aria-label="Mobile Navigation" hidden>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow" id="hero-badge"></p>
+          <h1 id="hero-title"></h1>
+          <p class="hero-subtitle" id="hero-subtitle"></p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="hero-cta-primary"></a>
+            <a href="#contact" class="btn btn-secondary" id="hero-cta-secondary"></a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Quick Profile Summary">
+          <dl class="quick-stats" id="quick-stats"></dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 class="section-title" id="about-heading"></h2>
+        <div class="about-body" id="about-body"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 class="section-title" id="skills-heading"></h2>
+        <p class="section-lead" id="skills-lead"></p>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-title" id="projects-heading"></h2>
+            <p class="section-lead" id="projects-lead"></p>
+          </div>
+          <div class="filter-group" id="project-filters" role="group" aria-label="Filter projects by category"></div>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="container">
+        <h2 class="section-title" id="experience-heading"></h2>
+        <div class="timeline" id="experience-list"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt" aria-labelledby="contact-heading">
+      <div class="container contact-box">
+        <div>
+          <h2 class="section-title" id="contact-heading"></h2>
+          <p class="section-lead" id="contact-lead"></p>
+        </div>
+        <div class="contact-actions" id="contact-actions"></div>
+        <p class="sr-live" id="copy-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-text"></p>
+      <a href="#top" class="back-to-top" id="back-to-top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
