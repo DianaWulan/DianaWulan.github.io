@@ -99,7 +99,7 @@ window.PORTFOLIO_DATA = {
               "Automated web UI test scenarios on BStack Demo covering product browsing, cart flow, and checkout verification using Katalon Studio.",
             tags: ["Katalon Studio", "Web UI", "E2E Testing"],
             links: [
-              { label: "GitHub", url: "https://github.com/DianaWulan" }
+              { label: "View Repository", url: "https://github.com/DianaWulan/WEB-UI-Automation-Katalon" }
             ]
           },
           {
@@ -111,7 +111,7 @@ window.PORTFOLIO_DATA = {
               "Web UI automation suite for Swag Labs built with Selenium WebDriver, TestNG, and Cucumber Gherkin scenarios for readable test coverage.",
             tags: ["Selenium", "TestNG", "Cucumber", "Java"],
             links: [
-              { label: "GitHub", url: "https://github.com/DianaWulan" }
+              { label: "View Repository", url: "https://github.com/DianaWulan/WEB-UI-Automation-SwagLabs" }
             ]
           },
           {
@@ -123,7 +123,7 @@ window.PORTFOLIO_DATA = {
               "Exploratory API testing in Postman followed by a structured automated API test suite using Cucumber, Maven, and TestNG against FakeRestAPI.",
             tags: ["Cucumber", "Maven", "TestNG", "REST API"],
             links: [
-              { label: "GitHub", url: "https://github.com/DianaWulan" }
+              { label: "View Repository", url: "https://github.com/DianaWulan/API-Automation-FakeRestAPI" }
             ]
           },
           {
@@ -135,7 +135,7 @@ window.PORTFOLIO_DATA = {
               "Performance and load testing on API endpoints using Apache JMeter to evaluate throughput, latency, and error rates under concurrent virtual users.",
             tags: ["Apache JMeter", "Load Testing", "API Testing"],
             links: [
-              { label: "GitHub", url: "https://github.com/DianaWulan" }
+              { label: "View Repository", url: "https://github.com/DianaWulan/JMeter-API-Test" }
             ]
           },
           {
@@ -270,7 +270,7 @@ window.PORTFOLIO_DATA = {
               "Skenario pengujian Web UI otomatis pada BStack Demo mencakup penelusuran produk, keranjang belanja, hingga verifikasi checkout menggunakan Katalon Studio.",
             tags: ["Katalon Studio", "Web UI", "E2E Testing"],
             links: [
-              { label: "GitHub", url: "https://github.com/DianaWulan" }
+              { label: "Lihat Repository", url: "https://github.com/DianaWulan/WEB-UI-Automation-Katalon" }
             ]
           },
           {
@@ -282,7 +282,7 @@ window.PORTFOLIO_DATA = {
               "Suite otomasi Web UI untuk Swag Labs menggunakan Selenium WebDriver, TestNG, dan skenario Cucumber Gherkin agar cakupan uji mudah dibaca.",
             tags: ["Selenium", "TestNG", "Cucumber", "Java"],
             links: [
-              { label: "GitHub", url: "https://github.com/DianaWulan" }
+              { label: "Lihat Repository", url: "https://github.com/DianaWulan/WEB-UI-Automation-SwagLabs" }
             ]
           },
           {
@@ -294,7 +294,7 @@ window.PORTFOLIO_DATA = {
               "Pengujian API eksploratif di Postman yang dilanjutkan dengan suite otomasi API terstruktur menggunakan Cucumber, Maven, dan TestNG pada FakeRestAPI.",
             tags: ["Cucumber", "Maven", "TestNG", "REST API"],
             links: [
-              { label: "GitHub", url: "https://github.com/DianaWulan" }
+              { label: "Lihat Repository", url: "https://github.com/DianaWulan/API-Automation-FakeRestAPI" }
             ]
           },
           {
@@ -306,7 +306,7 @@ window.PORTFOLIO_DATA = {
               "Pengujian performa dan beban pada endpoint API menggunakan Apache JMeter untuk mengevaluasi throughput, latensi, dan rasio error saat beban pengguna bersamaan.",
             tags: ["Apache JMeter", "Load Testing", "API Testing"],
             links: [
-              { label: "GitHub", url: "https://github.com/DianaWulan" }
+              { label: "Lihat Repository", url: "https://github.com/DianaWulan/JMeter-API-Test" }
             ]
           },
           {
