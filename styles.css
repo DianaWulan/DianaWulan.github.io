@@ -162,20 +162,73 @@ a:hover {
   gap: 0.5rem;
 }
 
-.control-btn {
-  border: 1px solid var(--border);
-  background-color: var(--surface-alt);
-  color: var(--text);
-  padding: 0.45rem 0.75rem;
-  border-radius: 8px;
+.control-btn,
+.filter-btn,
+.back-to-top,
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 10px;
   font-family: inherit;
-  font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
+  border: 1px solid var(--accent);
+  background-color: var(--accent);
+  color: var(--accent-on);
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
 }
 
-.control-btn:hover {
-  border-color: var(--accent);
+.control-btn {
+  padding: 0.45rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.filter-btn {
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.back-to-top {
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.btn {
+  padding: 0.75rem 1.35rem;
+  font-size: 0.95rem;
+}
+
+.control-btn:hover,
+.filter-btn:hover,
+.back-to-top:hover,
+.btn:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: var(--accent-on);
+  text-decoration: none;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.22);
+}
+
+.control-btn:active,
+.control-btn.is-clicked,
+.filter-btn:active,
+.filter-btn[aria-pressed="true"],
+.back-to-top:active,
+.back-to-top.is-clicked,
+.btn:active,
+.btn.is-clicked,
+.btn.btn-copied {
+  background-color: #ffffff;
+  color: #0f766e;
+  border-color: #0f766e;
+  transform: translateY(1px) scale(0.98);
+  box-shadow: none;
 }
 
 .nav-mobile {
@@ -272,68 +325,7 @@ a:hover {
   gap: 0.85rem;
 }
 
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  padding: 0.75rem 1.35rem;
-  border-radius: 10px;
-  font-family: inherit;
-  font-size: 0.95rem;
-  font-weight: 600;
-  cursor: pointer;
-  border: 1px solid transparent;
-  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
-}
-
-.btn:hover {
-  text-decoration: none;
-  transform: translateY(-1px);
-}
-
-.btn:active,
-.btn.is-clicked {
-  transform: translateY(1px) scale(0.98);
-}
-
-.btn-primary {
-  background-color: var(--accent);
-  color: var(--accent-on);
-}
-
-.btn-primary:hover {
-  background-color: var(--accent-hover);
-  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.25);
-}
-
-.btn-primary:active,
-.btn-primary.is-clicked,
-.btn-primary.btn-copied {
-  background-color: #ffffff;
-  color: #0f766e;
-  border-color: #0f766e;
-}
-
-.btn-secondary {
-  background-color: var(--surface);
-  color: var(--text);
-  border-color: var(--border);
-}
-
-.btn-secondary:hover {
-  background-color: var(--accent-soft);
-  color: var(--accent-soft-text);
-  border-color: var(--accent);
-}
-
-.btn-secondary:active,
-.btn-secondary.is-clicked,
-.btn-secondary.btn-copied {
-  background-color: var(--accent);
-  color: var(--accent-on);
-  border-color: var(--accent);
-}
+/* Hero CTA & shared button spacing */
 
 .hero-card {
   background-color: var(--surface);
@@ -434,24 +426,6 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
-}
-
-.filter-btn {
-  border: 1px solid var(--border);
-  background-color: var(--surface);
-  color: var(--text);
-  padding: 0.45rem 0.85rem;
-  border-radius: 999px;
-  font-family: inherit;
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.filter-btn[aria-pressed="true"] {
-  background-color: var(--accent);
-  color: var(--accent-on);
-  border-color: var(--accent);
 }
 
 .projects-grid {
@@ -603,26 +577,4 @@ a:hover {
   margin: 0;
 }
 
-.back-to-top {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.45rem 0.9rem;
-  border-radius: 8px;
-  border: 1px solid var(--border);
-  background-color: var(--surface-alt);
-  color: var(--accent);
-  font-weight: 600;
-  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
-}
-
-.back-to-top:hover {
-  background-color: var(--accent);
-  color: var(--accent-on);
-  border-color: var(--accent);
-  text-decoration: none;
-}
-
-.back-to-top:active {
-  transform: translateY(1px) scale(0.98);
-}
+/* Back to top inherits unified button styles above */

@@ -12,6 +12,11 @@
   const menuToggle = document.getElementById("menu-toggle");
   const mobileNav = document.getElementById("mobile-nav");
 
+  function flashClicked(el, duration = 600) {
+    el.classList.add("is-clicked");
+    setTimeout(() => el.classList.remove("is-clicked"), duration);
+  }
+
   function setTheme(theme) {
     currentTheme = theme;
     root.setAttribute("data-theme", theme);
@@ -207,10 +212,7 @@
     });
 
     [linkedin, github].forEach((btn) => {
-      btn.addEventListener("click", () => {
-        btn.classList.add("is-clicked");
-        setTimeout(() => btn.classList.remove("is-clicked"), 900);
-      });
+      btn.addEventListener("click", () => flashClicked(btn, 900));
     });
 
     actions.appendChild(linkedin);
@@ -239,6 +241,7 @@
   }
 
   langToggle.addEventListener("click", () => {
+    flashClicked(langToggle, 350);
     currentLang = currentLang === "en" ? "id" : "en";
     localStorage.setItem("portfolio_lang", currentLang);
     activeCategory = "ALL";
@@ -246,10 +249,12 @@
   });
 
   themeToggle.addEventListener("click", () => {
+    flashClicked(themeToggle, 350);
     setTheme(currentTheme === "light" ? "dark" : "light");
   });
 
   menuToggle.addEventListener("click", () => {
+    flashClicked(menuToggle, 350);
     const expanded = menuToggle.getAttribute("aria-expanded") === "true";
     menuToggle.setAttribute("aria-expanded", String(!expanded));
     mobileNav.hidden = expanded;
@@ -262,10 +267,15 @@
     });
   });
 
+  document.querySelectorAll("#hero-cta-primary, #hero-cta-secondary").forEach((btn) => {
+    btn.addEventListener("click", () => flashClicked(btn, 600));
+  });
+
   const backToTopLink = document.getElementById("back-to-top");
   if (backToTopLink) {
     backToTopLink.addEventListener("click", (e) => {
       e.preventDefault();
+      flashClicked(backToTopLink, 600);
       const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       window.scrollTo({
         top: 0,
