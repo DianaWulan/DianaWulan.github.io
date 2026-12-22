@@ -284,11 +284,17 @@ a:hover {
   font-weight: 600;
   cursor: pointer;
   border: 1px solid transparent;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
 }
 
 .btn:hover {
   text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.btn:active,
+.btn.is-clicked {
+  transform: translateY(1px) scale(0.98);
 }
 
 .btn-primary {
@@ -298,6 +304,14 @@ a:hover {
 
 .btn-primary:hover {
   background-color: var(--accent-hover);
+  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.25);
+}
+
+.btn-primary:active,
+.btn-primary.is-clicked {
+  background-color: var(--accent-soft);
+  color: var(--accent-soft-text);
+  border-color: var(--accent);
 }
 
 .btn-secondary {
@@ -307,6 +321,16 @@ a:hover {
 }
 
 .btn-secondary:hover {
+  background-color: var(--accent-soft);
+  color: var(--accent-soft-text);
+  border-color: var(--accent);
+}
+
+.btn-secondary:active,
+.btn-secondary.is-clicked,
+.btn-secondary.btn-copied {
+  background-color: var(--accent);
+  color: var(--accent-on);
   border-color: var(--accent);
 }
 
@@ -579,5 +603,25 @@ a:hover {
 }
 
 .back-to-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: var(--surface-alt);
+  color: var(--accent);
   font-weight: 600;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+
+.back-to-top:hover {
+  background-color: var(--accent);
+  color: var(--accent-on);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+.back-to-top:active {
+  transform: translateY(1px) scale(0.98);
 }

@@ -189,6 +189,7 @@
 
     const copyBtn = createEl("button", "btn btn-secondary", t.contact.copyEmailLabel);
     copyBtn.type = "button";
+    let copyTimer = null;
     copyBtn.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(data.profile.email);
@@ -196,6 +197,20 @@
       } catch {
         status.textContent = data.profile.email;
       }
+      copyBtn.classList.add("btn-copied");
+      copyBtn.textContent = currentLang === "id" ? "Tersalin!" : "Copied!";
+      clearTimeout(copyTimer);
+      copyTimer = setTimeout(() => {
+        copyBtn.classList.remove("btn-copied");
+        copyBtn.textContent = t.contact.copyEmailLabel;
+      }, 1800);
+    });
+
+    [linkedin, github].forEach((btn) => {
+      btn.addEventListener("click", () => {
+        btn.classList.add("is-clicked");
+        setTimeout(() => btn.classList.remove("is-clicked"), 450);
+      });
     });
 
     actions.appendChild(linkedin);
@@ -246,6 +261,18 @@
       mobileNav.hidden = true;
     });
   });
+
+  const backToTopLink = document.getElementById("back-to-top");
+  if (backToTopLink) {
+    backToTopLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({
+        top: 0,
+        behavior: reduceMotion ? "auto" : "smooth"
+      });
+    });
+  }
 
   setTheme(currentTheme);
   renderAll();
