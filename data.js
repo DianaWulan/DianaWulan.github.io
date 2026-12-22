@@ -22,8 +22,13 @@ window.PORTFOLIO_DATA = {
         title: "Building reliable mobile & web quality through thoughtful automation.",
         subtitle:
           "Hi, I'm Diana Wulandari. I design resilient test frameworks, mobile automation suites, and quality gates that help engineering teams ship with confidence.",
-        ctaPrimary: "View Projects",
+        ctaPrimary: "View Projects →",
         ctaSecondary: "Get in Touch",
+        profileCard: {
+          initials: "DW",
+          role: "SDET · Digital Banking",
+          status: "● Open to connect"
+        },
         stats: [
           { label: "Focus", value: "Mobile & API Test Automation" },
           { label: "Primary Stack", value: "Appium, Katalon, Groovy, Python" },
@@ -65,6 +70,7 @@ window.PORTFOLIO_DATA = {
             title: "Mobile Banking E2E Automation Suite",
             category: "Mobile QA",
             year: "2026",
+            impact: "↑ Faster E2E regression across Android & iOS",
             description:
               "Modular Appium and Katalon test architecture covering onboarding, fund transfers, QR payments, and account inquiry with dynamic test data.",
             tags: ["Katalon", "Appium", "Groovy", "Data-Driven"],
@@ -76,6 +82,7 @@ window.PORTFOLIO_DATA = {
             title: "Resilient Locator & Self-Healing Strategy",
             category: "Automation",
             year: "2026",
+            impact: "↓ Reduced flaky UI locator failures",
             description:
               "Cross-platform testID standardization and fallback locator heuristics to reduce flaky mobile UI tests across Android and iOS builds.",
             tags: ["testID", "Appium", "AST Healing", "CI Stability"],
@@ -87,6 +94,7 @@ window.PORTFOLIO_DATA = {
             title: "QA Traceability & Execution Dashboard",
             category: "Web / Tools",
             year: "2025",
+            impact: "100% RTM coverage for release readiness",
             description:
               "Structured Requirements Traceability Matrix (RTM) and automated pass-rate reporting workflow connecting test cases to release readiness.",
             tags: ["Google Sheets", "Python", "Reporting", "QA Ops"],
@@ -137,8 +145,13 @@ window.PORTFOLIO_DATA = {
         title: "Menjaga kualitas aplikasi mobile & web lewat otomasi yang andal.",
         subtitle:
           "Halo, saya Diana Wulandari. Saya merancang framework pengujian, otomasi aplikasi mobile, dan quality gate agar tim engineering bisa merilis produk dengan percaya diri.",
-        ctaPrimary: "Lihat Proyek",
+        ctaPrimary: "Lihat Proyek →",
         ctaSecondary: "Hubungi Saya",
+        profileCard: {
+          initials: "DW",
+          role: "SDET · Digital Banking",
+          status: "● Terbuka terhubung"
+        },
         stats: [
           { label: "Fokus", value: "Otomasi Pengujian Mobile & API" },
           { label: "Stack Utama", value: "Appium, Katalon, Groovy, Python" },
@@ -180,6 +193,7 @@ window.PORTFOLIO_DATA = {
             title: "Suite Otomasi E2E Mobile Banking",
             category: "Mobile QA",
             year: "2026",
+            impact: "↑ Regresi E2E lebih cepat di Android & iOS",
             description:
               "Arsitektur pengujian modular berbasis Appium dan Katalon yang mencakup onboarding, transfer dana, pembayaran QR, dan cek saldo dengan data dinamis.",
             tags: ["Katalon", "Appium", "Groovy", "Data-Driven"],
@@ -191,6 +205,7 @@ window.PORTFOLIO_DATA = {
             title: "Strategi Locator Tangguh & Self-Healing",
             category: "Automation",
             year: "2026",
+            impact: "↓ Menekan kegagalan tes akibat locator flaky",
             description:
               "Standardisasi testID lintas platform dan heuristik locator cadangan untuk menekan tes flaky di build Android maupun iOS.",
             tags: ["testID", "Appium", "AST Healing", "CI Stability"],
@@ -202,6 +217,7 @@ window.PORTFOLIO_DATA = {
             title: "Dashboard Traceability & Eksekusi QA",
             category: "Web / Tools",
             year: "2025",
+            impact: "100% keterlacakan RTM untuk kesiapan rilis",
             description:
               "Requirements Traceability Matrix (RTM) terstruktur dan alur pelaporan pass-rate otomatis yang menghubungkan test case ke kesiapan rilis.",
             tags: ["Google Sheets", "Python", "Reporting", "QA Ops"],

@@ -50,6 +50,19 @@
     document.getElementById("hero-cta-primary").textContent = t.hero.ctaPrimary;
     document.getElementById("hero-cta-secondary").textContent = t.hero.ctaSecondary;
 
+    const profileMini = document.getElementById("profile-mini");
+    if (profileMini && t.hero.profileCard) {
+      profileMini.innerHTML = "";
+      const avatar = createEl("div", "profile-avatar", t.hero.profileCard.initials);
+      avatar.setAttribute("aria-hidden", "true");
+      const meta = createEl("div", "profile-meta");
+      meta.appendChild(createEl("h2", "", data.profile.name));
+      meta.appendChild(createEl("p", "profile-role", t.hero.profileCard.role));
+      meta.appendChild(createEl("p", "profile-status", t.hero.profileCard.status));
+      profileMini.appendChild(avatar);
+      profileMini.appendChild(meta);
+    }
+
     const statsEl = document.getElementById("quick-stats");
     statsEl.innerHTML = "";
     t.hero.stats.forEach((item) => {
@@ -128,6 +141,9 @@
       top.appendChild(meta);
 
       top.appendChild(createEl("h3", "", proj.title));
+      if (proj.impact) {
+        top.appendChild(createEl("p", "project-impact", proj.impact));
+      }
       top.appendChild(createEl("p", "", proj.description));
 
       const tags = createEl("ul", "tag-list");
