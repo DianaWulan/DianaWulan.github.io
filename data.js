@@ -49,55 +49,91 @@ window.PORTFOLIO_DATA = {
         groups: [
           {
             title: "Mobile & Web Automation",
-            items: ["Appium", "Katalon Studio", "Playwright", "Compose Multiplatform QA", "React Native Testing"]
+            items: ["Appium", "Katalon Studio", "Selenium", "TestNG", "Cucumber (BDD)", "Maven"]
           },
           {
-            title: "Languages & Scripting",
-            items: ["Groovy", "Java", "Python", "JavaScript", "SQL"]
+            title: "API & Performance Testing",
+            items: ["Postman", "JMeter", "REST API Testing", "FakeRestAPI", "ISO 8583 Simulation"]
           },
           {
-            title: "API, Host & CI/CD",
-            items: ["REST API Testing", "ISO 8583 Simulation", "Git & GitHub", "GitHub Actions", "Jira & Test Management"]
+            title: "Languages & QA Ops",
+            items: ["Java", "Groovy", "Python", "SQL", "Git & GitHub", "Jira & Test Management"]
           }
         ]
       },
       projects: {
         heading: "Featured Projects",
-        lead: "Selected automation frameworks and quality engineering initiatives. Easy to expand anytime.",
+        lead: "Selected QA automation, API, and performance testing projects.",
         allFilter: "All",
         items: [
           {
             title: "Mobile Banking E2E Automation Suite",
             category: "Mobile QA",
             year: "2026",
-            impact: "↑ Faster E2E regression across Android & iOS",
+            impact: "Appium & Katalon E2E mobile regression",
             description:
-              "Modular Appium and Katalon test architecture covering onboarding, fund transfers, QR payments, and account inquiry with dynamic test data.",
-            tags: ["Katalon", "Appium", "Groovy", "Data-Driven"],
+              "Modular mobile test automation covering onboarding, fund transfers, QR payments, and account inquiry with structured test data.",
+            tags: ["Katalon", "Appium", "Groovy", "Mobile QA"],
             links: [
               { label: "GitHub", url: "https://github.com/DianaWulan" }
             ]
           },
           {
-            title: "Resilient Locator & Self-Healing Strategy",
-            category: "Automation",
-            year: "2026",
-            impact: "↓ Reduced flaky UI locator failures",
+            title: "WEB UI Automation with Katalon (BStack Demo)",
+            category: "Web UI",
+            year: "Feb 2025",
+            impact: "End-to-end web UI regression with Katalon",
             description:
-              "Cross-platform testID standardization and fallback locator heuristics to reduce flaky mobile UI tests across Android and iOS builds.",
-            tags: ["testID", "Appium", "AST Healing", "CI Stability"],
+              "Automated web UI test scenarios on BStack Demo covering product browsing, cart flow, and checkout verification using Katalon Studio.",
+            tags: ["Katalon Studio", "Web UI", "E2E Testing"],
             links: [
               { label: "GitHub", url: "https://github.com/DianaWulan" }
             ]
           },
           {
-            title: "QA Traceability & Execution Dashboard",
-            category: "Web / Tools",
+            title: "WEB UI Automation (Swag Labs)",
+            category: "Web UI",
+            year: "Jan 2025",
+            impact: "BDD Cucumber + Selenium + TestNG framework",
+            description:
+              "Web UI automation suite for Swag Labs built with Selenium WebDriver, TestNG, and Cucumber Gherkin scenarios for readable test coverage.",
+            tags: ["Selenium", "TestNG", "Cucumber", "Java"],
+            links: [
+              { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          },
+          {
+            title: "API Automation Testing (FakeRestAPI)",
+            category: "API & Performance",
             year: "2025",
-            impact: "100% RTM coverage for release readiness",
+            impact: "Postman validation to Cucumber + Maven + TestNG suite",
             description:
-              "Structured Requirements Traceability Matrix (RTM) and automated pass-rate reporting workflow connecting test cases to release readiness.",
-            tags: ["Google Sheets", "Python", "Reporting", "QA Ops"],
+              "Exploratory API testing in Postman followed by a structured automated API test suite using Cucumber, Maven, and TestNG against FakeRestAPI.",
+            tags: ["Cucumber", "Maven", "TestNG", "REST API"],
+            links: [
+              { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          },
+          {
+            title: "API Performance (Load) Testing",
+            category: "API & Performance",
+            year: "Dec 2024",
+            impact: "Load & response-time profiling with JMeter",
+            description:
+              "Performance and load testing on API endpoints using Apache JMeter to evaluate throughput, latency, and error rates under concurrent virtual users.",
+            tags: ["Apache JMeter", "Load Testing", "API Testing"],
+            links: [
+              { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          },
+          {
+            title: "API Testing with Postman (FakeRestAPI)",
+            category: "API & Performance",
+            year: "2024",
+            impact: "Structured request collections & assertions",
+            description:
+              "Functional REST API testing on FakeRestAPI using Postman collections, environment variables, and response status/payload assertions.",
+            tags: ["Postman", "REST API", "Assertions"],
             links: [
               { label: "GitHub", url: "https://github.com/DianaWulan" }
             ]
@@ -172,55 +208,91 @@ window.PORTFOLIO_DATA = {
         groups: [
           {
             title: "Otomasi Mobile & Web",
-            items: ["Appium", "Katalon Studio", "Playwright", "Compose Multiplatform QA", "React Native Testing"]
+            items: ["Appium", "Katalon Studio", "Selenium", "TestNG", "Cucumber (BDD)", "Maven"]
           },
           {
-            title: "Bahasa & Scripting",
-            items: ["Groovy", "Java", "Python", "JavaScript", "SQL"]
+            title: "API & Performance Testing",
+            items: ["Postman", "JMeter", "REST API Testing", "FakeRestAPI", "Simulasi ISO 8583"]
           },
           {
-            title: "API, Host & CI/CD",
-            items: ["REST API Testing", "Simulasi ISO 8583", "Git & GitHub", "GitHub Actions", "Jira & Manajemen Uji"]
+            title: "Bahasa & QA Ops",
+            items: ["Java", "Groovy", "Python", "SQL", "Git & GitHub", "Jira & Manajemen Uji"]
           }
         ]
       },
       projects: {
         heading: "Proyek Pilihan",
-        lead: "Beberapa inisiatif framework otomasi dan quality engineering. Mudah ditambah kapan saja.",
+        lead: "Kumpulan proyek otomasi QA, pengujian API, dan performance testing.",
         allFilter: "Semua",
         items: [
           {
             title: "Suite Otomasi E2E Mobile Banking",
             category: "Mobile QA",
             year: "2026",
-            impact: "↑ Regresi E2E lebih cepat di Android & iOS",
+            impact: "Otomasi regresi mobile E2E dengan Appium & Katalon",
             description:
-              "Arsitektur pengujian modular berbasis Appium dan Katalon yang mencakup onboarding, transfer dana, pembayaran QR, dan cek saldo dengan data dinamis.",
-            tags: ["Katalon", "Appium", "Groovy", "Data-Driven"],
+              "Otomasi pengujian mobile modular yang mencakup onboarding, transfer dana, pembayaran QR, dan cek saldo dengan data uji terstruktur.",
+            tags: ["Katalon", "Appium", "Groovy", "Mobile QA"],
             links: [
               { label: "GitHub", url: "https://github.com/DianaWulan" }
             ]
           },
           {
-            title: "Strategi Locator Tangguh & Self-Healing",
-            category: "Automation",
-            year: "2026",
-            impact: "↓ Menekan kegagalan tes akibat locator flaky",
+            title: "WEB UI Automation with Katalon (BStack Demo)",
+            category: "Web UI",
+            year: "Feb 2025",
+            impact: "Regresi Web UI end-to-end dengan Katalon Studio",
             description:
-              "Standardisasi testID lintas platform dan heuristik locator cadangan untuk menekan tes flaky di build Android maupun iOS.",
-            tags: ["testID", "Appium", "AST Healing", "CI Stability"],
+              "Skenario pengujian Web UI otomatis pada BStack Demo mencakup penelusuran produk, keranjang belanja, hingga verifikasi checkout menggunakan Katalon Studio.",
+            tags: ["Katalon Studio", "Web UI", "E2E Testing"],
             links: [
               { label: "GitHub", url: "https://github.com/DianaWulan" }
             ]
           },
           {
-            title: "Dashboard Traceability & Eksekusi QA",
-            category: "Web / Tools",
+            title: "WEB UI Automation (Swag Labs)",
+            category: "Web UI",
+            year: "Jan 2025",
+            impact: "Framework BDD Cucumber + Selenium + TestNG",
+            description:
+              "Suite otomasi Web UI untuk Swag Labs menggunakan Selenium WebDriver, TestNG, dan skenario Cucumber Gherkin agar cakupan uji mudah dibaca.",
+            tags: ["Selenium", "TestNG", "Cucumber", "Java"],
+            links: [
+              { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          },
+          {
+            title: "API Automation Testing (FakeRestAPI)",
+            category: "API & Performance",
             year: "2025",
-            impact: "100% keterlacakan RTM untuk kesiapan rilis",
+            impact: "Dari validasi Postman ke suite Cucumber + Maven + TestNG",
             description:
-              "Requirements Traceability Matrix (RTM) terstruktur dan alur pelaporan pass-rate otomatis yang menghubungkan test case ke kesiapan rilis.",
-            tags: ["Google Sheets", "Python", "Reporting", "QA Ops"],
+              "Pengujian API eksploratif di Postman yang dilanjutkan dengan suite otomasi API terstruktur menggunakan Cucumber, Maven, dan TestNG pada FakeRestAPI.",
+            tags: ["Cucumber", "Maven", "TestNG", "REST API"],
+            links: [
+              { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          },
+          {
+            title: "API Performance (Load) Testing",
+            category: "API & Performance",
+            year: "Des 2024",
+            impact: "Pengujian beban & waktu respons dengan JMeter",
+            description:
+              "Pengujian performa dan beban pada endpoint API menggunakan Apache JMeter untuk mengevaluasi throughput, latensi, dan rasio error saat beban pengguna bersamaan.",
+            tags: ["Apache JMeter", "Load Testing", "API Testing"],
+            links: [
+              { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          },
+          {
+            title: "API Testing with Postman (FakeRestAPI)",
+            category: "API & Performance",
+            year: "2024",
+            impact: "Koleksi request & asersi API terstruktur",
+            description:
+              "Pengujian fungsional REST API pada FakeRestAPI menggunakan koleksi Postman, variabel environment, serta asersi status dan payload respons.",
+            tags: ["Postman", "REST API", "Assertions"],
             links: [
               { label: "GitHub", url: "https://github.com/DianaWulan" }
             ]
