@@ -49,7 +49,7 @@ window.PORTFOLIO_DATA = {
         groups: [
           {
             title: "Mobile & Web Automation",
-            items: ["Appium", "Katalon Studio", "Selenium", "TestNG", "Cucumber (BDD)", "Maven"]
+            items: ["Appium", "Katalon Studio", "Playwright", "Selenium", "TestNG", "Cucumber (BDD)", "Maven"]
           },
           {
             title: "API & Performance Testing",
@@ -57,7 +57,7 @@ window.PORTFOLIO_DATA = {
           },
           {
             title: "Languages & QA Ops",
-            items: ["Java", "Groovy", "Python", "SQL", "Git & GitHub", "Jira & Test Management"]
+            items: ["Java", "Groovy", "Python", "JavaScript", "Git & GitHub", "GitHub Actions", "Jira & Test Management"]
           }
         ]
       },
@@ -76,6 +76,18 @@ window.PORTFOLIO_DATA = {
             tags: ["Katalon", "Appium", "Groovy", "Mobile QA"],
             links: [
               { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          },
+          {
+            title: "Playwright Web E2E + CI & Discord Reporting",
+            category: "Web UI",
+            year: "2026",
+            impact: "POM + GitHub Actions CI + Discord test alerts",
+            description:
+              "End-to-end Playwright test framework for SwagLabs using Page Object Model, 19 feature-grouped specs, visual assertions, automated GitHub Actions CI, and Discord pass/fail notifications.",
+            tags: ["Playwright", "GitHub Actions", "POM", "Discord Webhook"],
+            links: [
+              { label: "View Repository", url: "https://github.com/DianaWulan/Playwright-Project-v01" }
             ]
           },
           {
@@ -208,7 +220,7 @@ window.PORTFOLIO_DATA = {
         groups: [
           {
             title: "Otomasi Mobile & Web",
-            items: ["Appium", "Katalon Studio", "Selenium", "TestNG", "Cucumber (BDD)", "Maven"]
+            items: ["Appium", "Katalon Studio", "Playwright", "Selenium", "TestNG", "Cucumber (BDD)", "Maven"]
           },
           {
             title: "API & Performance Testing",
@@ -216,7 +228,7 @@ window.PORTFOLIO_DATA = {
           },
           {
             title: "Bahasa & QA Ops",
-            items: ["Java", "Groovy", "Python", "SQL", "Git & GitHub", "Jira & Manajemen Uji"]
+            items: ["Java", "Groovy", "Python", "JavaScript", "Git & GitHub", "GitHub Actions", "Jira & Manajemen Uji"]
           }
         ]
       },
@@ -235,6 +247,18 @@ window.PORTFOLIO_DATA = {
             tags: ["Katalon", "Appium", "Groovy", "Mobile QA"],
             links: [
               { label: "GitHub", url: "https://github.com/DianaWulan" }
+            ]
+          },
+          {
+            title: "Playwright Web E2E + CI & Notifikasi Discord",
+            category: "Web UI",
+            year: "2026",
+            impact: "POM + GitHub Actions CI + laporan Discord otomatis",
+            description:
+              "Framework pengujian E2E Playwright untuk SwagLabs dengan Page Object Model, 19 file spec per fitur, visual assertion, CI otomatis lewat GitHub Actions, serta notifikasi hasil tes ke Discord.",
+            tags: ["Playwright", "GitHub Actions", "POM", "Discord Webhook"],
+            links: [
+              { label: "Lihat Repository", url: "https://github.com/DianaWulan/Playwright-Project-v01" }
             ]
           },
           {
