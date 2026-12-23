@@ -75,7 +75,7 @@ window.PORTFOLIO_DATA = {
               "Modular mobile test automation covering onboarding, fund transfers, QR payments, and account inquiry with structured test data.",
             tags: ["Katalon", "Appium", "Groovy", "Mobile QA"],
             links: [
-              { label: "GitHub", url: "https://github.com/DianaWulan" }
+              { label: "Product Page (M-Smile)", url: "https://bankmega.com/id/layanan/m-smile/" }
             ]
           },
           {
@@ -147,7 +147,7 @@ window.PORTFOLIO_DATA = {
               "Functional REST API testing on FakeRestAPI using Postman collections, environment variables, and response status/payload assertions.",
             tags: ["Postman", "REST API", "Assertions"],
             links: [
-              { label: "GitHub", url: "https://github.com/DianaWulan" }
+              { label: "View Repository", url: "https://github.com/DianaWulan/API-Automation-FakeRestAPI" }
             ]
           }
         ]
@@ -257,7 +257,7 @@ window.PORTFOLIO_DATA = {
               "Otomasi pengujian mobile modular yang mencakup onboarding, transfer dana, pembayaran QR, dan cek saldo dengan data uji terstruktur.",
             tags: ["Katalon", "Appium", "Groovy", "Mobile QA"],
             links: [
-              { label: "GitHub", url: "https://github.com/DianaWulan" }
+              { label: "Halaman Produk (M-Smile)", url: "https://bankmega.com/id/layanan/m-smile/" }
             ]
           },
           {
@@ -329,7 +329,7 @@ window.PORTFOLIO_DATA = {
               "Pengujian fungsional REST API pada FakeRestAPI menggunakan koleksi Postman, variabel environment, serta asersi status dan payload respons.",
             tags: ["Postman", "REST API", "Assertions"],
             links: [
-              { label: "GitHub", url: "https://github.com/DianaWulan" }
+              { label: "Lihat Repository", url: "https://github.com/DianaWulan/API-Automation-FakeRestAPI" }
             ]
           }
         ]
