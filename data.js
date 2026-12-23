@@ -53,8 +53,8 @@ window.PORTFOLIO_DATA = {
             items: ["Appium", "Katalon Studio", "Playwright", "Selenium", "TestNG", "Cucumber (BDD)", "Maven"]
           },
           {
-            title: "API & Performance Testing",
-            items: ["Postman", "JMeter", "REST API Testing", "FakeRestAPI", "ISO 8583 Simulation"]
+            title: "API, Security & Performance",
+            items: ["Postman", "JMeter", "OWASP ZAP", "REST API Testing", "Security Headers & Auth QA", "ISO 8583 Simulation"]
           },
           {
             title: "Languages & QA Ops",
@@ -113,6 +113,18 @@ window.PORTFOLIO_DATA = {
             tags: ["Selenium", "TestNG", "Cucumber", "Java"],
             links: [
               { label: "View Repository", url: "https://github.com/DianaWulan/WEB-UI-Automation-SwagLabs" }
+            ]
+          },
+          {
+            title: "QA Security - Web & API (OWASP ZAP & Pytest)",
+            category: "Security QA",
+            year: "2026",
+            impact: "OWASP ZAP DAST scan + Pytest security baseline CI",
+            description:
+              "Defensive Web and API security testing suite targeting a local OWASP Juice Shop lab, automating unauthenticated access checks, security header audits, and OWASP ZAP baseline scans in GitHub Actions.",
+            tags: ["OWASP ZAP", "Pytest", "Web & API Security", "GitHub Actions"],
+            links: [
+              { label: "View Repository", url: "https://github.com/DianaWulan/QA-Security-Web" }
             ]
           },
           {
@@ -237,8 +249,8 @@ window.PORTFOLIO_DATA = {
             items: ["Appium", "Katalon Studio", "Playwright", "Selenium", "TestNG", "Cucumber (BDD)", "Maven"]
           },
           {
-            title: "API & Performance Testing",
-            items: ["Postman", "JMeter", "REST API Testing", "FakeRestAPI", "Simulasi ISO 8583"]
+            title: "API, Security & Performance",
+            items: ["Postman", "JMeter", "OWASP ZAP", "REST API Testing", "Security Headers & Auth QA", "Simulasi ISO 8583"]
           },
           {
             title: "Bahasa & QA Ops",
@@ -297,6 +309,18 @@ window.PORTFOLIO_DATA = {
             tags: ["Selenium", "TestNG", "Cucumber", "Java"],
             links: [
               { label: "Lihat Repository", url: "https://github.com/DianaWulan/WEB-UI-Automation-SwagLabs" }
+            ]
+          },
+          {
+            title: "QA Security - Web & API (OWASP ZAP & Pytest)",
+            category: "Security QA",
+            year: "2026",
+            impact: "OWASP ZAP DAST scan + Pytest security baseline CI",
+            description:
+              "Suite pengujian keamanan defensif Web dan API pada lab lokal OWASP Juice Shop, mengotomasi validasi akses tanpa autentikasi, audit security headers, serta pemindaian OWASP ZAP di GitHub Actions.",
+            tags: ["OWASP ZAP", "Pytest", "Web & API Security", "GitHub Actions"],
+            links: [
+              { label: "Lihat Repository", url: "https://github.com/DianaWulan/QA-Security-Web" }
             ]
           },
           {
