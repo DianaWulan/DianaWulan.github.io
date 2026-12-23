@@ -156,13 +156,24 @@ window.PORTFOLIO_DATA = {
         heading: "Experience & Certifications",
         items: [
           {
-            role: "QA Automation Engineer / SDET",
-            org: "Digital Banking Technology",
-            period: "Present",
+            role: "Software Quality Assurance (Katalon)",
+            org: "Bank Mega · South Jakarta, Indonesia",
+            period: "Sep 2025 - Present",
             points: [
-              "Designed and maintained automated regression suites for mobile banking apps across React Native and Kotlin/Compose Multiplatform.",
-              "Standardized two-pillar verification patterns and dynamic screenshot evidence capture for audit-ready QA sign-offs.",
-              "Collaborated closely with developers and product teams to triage root causes and prevent regression leaks."
+              "Designing and maintaining automated mobile banking regression suites using Katalon Studio and Appium.",
+              "Standardizing verification patterns, data-driven test cases, and dynamic screenshot evidence for QA sign-offs.",
+              "Collaborating closely with engineering and product teams to triage defects and prevent regressions."
+            ]
+          },
+          {
+            role: "Quality Engineer Intern",
+            org: "VCGamers · Bekasi Regency, West Java, Indonesia",
+            period: "Mar 2025 - Sep 2025",
+            points: [
+              "Assisted in preparing checklists and test cases for feature and system testing.",
+              "Identified, documented, and reported bugs clearly and promptly with sufficient detail for fixes.",
+              "Created concise reports summarizing test coverage, test results, and key findings.",
+              "Provided feedback regarding features, usability, and issues identified during testing."
             ]
           }
         ]
@@ -327,13 +338,24 @@ window.PORTFOLIO_DATA = {
         heading: "Pengalaman & Sertifikasi",
         items: [
           {
-            role: "QA Automation Engineer / SDET",
-            org: "Digital Banking Technology",
-            period: "Sekarang",
+            role: "Software Quality Assurance (Katalon)",
+            org: "Bank Mega · Jakarta Selatan, Indonesia",
+            period: "Sep 2025 - Sekarang",
             points: [
-              "Merancang dan memelihara suite regresi otomatis untuk aplikasi mobile banking di React Native dan Kotlin/Compose Multiplatform.",
-              "Menstandardisasi pola verifikasi dua pilar dan pengambilan bukti screenshot dinamis untuk kebutuhan audit QA.",
-              "Berkolaborasi erat dengan tim developer dan produk untuk menelusuri akar masalah dan mencegah kebocoran regresi."
+              "Merancang dan memelihara suite regresi otomatis untuk aplikasi mobile banking menggunakan Katalon Studio dan Appium.",
+              "Menstandardisasi pola verifikasi, data-driven test cases, dan pengambilan bukti screenshot dinamis untuk kebutuhan sign-off QA.",
+              "Berkolaborasi erat dengan tim developer dan produk untuk menelusuri defect serta mencegah regresi."
+            ]
+          },
+          {
+            role: "Quality Engineer Intern",
+            org: "VCGamers · Kabupaten Bekasi, Jawa Barat, Indonesia",
+            period: "Mar 2025 - Sep 2025",
+            points: [
+              "Membantu menyusun checklist dan test case untuk pengujian fitur maupun sistem.",
+              "Mengidentifikasi, mendokumentasikan, dan melaporkan bug secara jelas dan cepat dengan detail yang memadai untuk perbaikan.",
+              "Menyusun laporan ringkas mengenai cakupan pengujian, hasil tes, dan temuan utama.",
+              "Memberikan masukan terkait fitur, usability, dan kendala yang ditemukan selama pengujian."
             ]
           }
         ]
