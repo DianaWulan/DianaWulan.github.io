@@ -6,7 +6,8 @@ window.PORTFOLIO_DATA = {
     name: "Diana Wulandari",
     email: "diana.dianawulandari@gmail.com",
     linkedin: "https://www.linkedin.com/in/dianawulandari",
-    github: "https://github.com/DianaWulan"
+    github: "https://github.com/DianaWulan",
+    cvUrl: ""
   },
   content: {
     en: {
@@ -153,7 +154,7 @@ window.PORTFOLIO_DATA = {
         ]
       },
       experience: {
-        heading: "Experience & Certifications",
+        heading: "Experience",
         items: [
           {
             role: "Software Quality Assurance (Katalon)",
@@ -184,7 +185,9 @@ window.PORTFOLIO_DATA = {
         linkedinLabel: "LinkedIn Profile",
         githubLabel: "GitHub Profile",
         copyEmailLabel: "Copy Email",
-        copiedMessage: "Email address copied to clipboard."
+        copiedMessage: "Email address copied to clipboard.",
+        downloadCvLabel: "Download CV",
+        cvUnavailableMessage: "CV PDF is available upon request via LinkedIn or email."
       },
       footer: {
         text: "Diana Wulandari. Built for easy updates and GitHub Pages.",
@@ -335,7 +338,7 @@ window.PORTFOLIO_DATA = {
         ]
       },
       experience: {
-        heading: "Pengalaman & Sertifikasi",
+        heading: "Pengalaman",
         items: [
           {
             role: "Software Quality Assurance (Katalon)",
@@ -366,7 +369,9 @@ window.PORTFOLIO_DATA = {
         linkedinLabel: "Profil LinkedIn",
         githubLabel: "Profil GitHub",
         copyEmailLabel: "Salin Email",
-        copiedMessage: "Alamat email berhasil disalin."
+        copiedMessage: "Alamat email berhasil disalin.",
+        downloadCvLabel: "Unduh CV",
+        cvUnavailableMessage: "CV PDF tersedia berdasarkan permintaan melalui LinkedIn atau email."
       },
       footer: {
         text: "Diana Wulandari. Dibuat agar mudah diperbarui dan siap untuk GitHub Pages.",

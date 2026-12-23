@@ -234,6 +234,22 @@
     actions.appendChild(linkedin);
     actions.appendChild(github);
     actions.appendChild(copyBtn);
+
+    if (data.profile.cvUrl) {
+      const cvLink = createEl("a", "btn btn-primary", t.contact.downloadCvLabel);
+      cvLink.href = data.profile.cvUrl;
+      cvLink.setAttribute("download", "");
+      cvLink.addEventListener("click", () => flashClicked(cvLink, 900));
+      actions.appendChild(cvLink);
+    } else {
+      const cvBtn = createEl("button", "btn btn-primary", t.contact.downloadCvLabel);
+      cvBtn.type = "button";
+      cvBtn.addEventListener("click", () => {
+        flashClicked(cvBtn, 900);
+        status.textContent = t.contact.cvUnavailableMessage;
+      });
+      actions.appendChild(cvBtn);
+    }
   }
 
   function renderFooter(t) {
