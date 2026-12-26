@@ -76,7 +76,7 @@ window.PORTFOLIO_DATA = {
               "Modular mobile test automation covering onboarding, fund transfers, QR payments, and account inquiry with structured test data.",
             tags: ["Katalon", "Appium", "Groovy", "Mobile QA"],
             links: [
-              { label: "Product Page (M-Smile)", url: "https://bankmega.com/id/layanan/m-smile/" }
+              { label: "Product Page (M-Smile)", url: "https://play.google.com/store/apps/details?id=com.msmile.bankmega&hl=id" }
             ]
           },
           {
@@ -272,7 +272,7 @@ window.PORTFOLIO_DATA = {
               "Otomasi pengujian mobile modular yang mencakup onboarding, transfer dana, pembayaran QR, dan cek saldo dengan data uji terstruktur.",
             tags: ["Katalon", "Appium", "Groovy", "Mobile QA"],
             links: [
-              { label: "Halaman Produk (M-Smile)", url: "https://bankmega.com/id/layanan/m-smile/" }
+              { label: "Halaman Produk (M-Smile)", url: "https://play.google.com/store/apps/details?id=com.msmile.bankmega&hl=id" }
             ]
           },
           {
